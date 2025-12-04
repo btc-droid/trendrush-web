@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Output build Next.js
+.next/
+out/
+
+# Production
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor folders/files
+.vscode/
+.idea/
+*.swp
+
+# Typescript
+*.tsbuildinfo
+
+# Next.js Cache
+.next/
+.vercel/
+
+# Local serverless folders
+.serverless/
+
+# Optional: if using TurboRepo
+turbo

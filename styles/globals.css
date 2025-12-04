@@ -1,0 +1,86 @@
+/* trendrush/styles/globals.css */
+
+/* -----------------------------------------
+   Import Base Tailwind
+------------------------------------------ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------------------
+   Global Reset
+------------------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -----------------------------------------
+   Global Body Style
+------------------------------------------ */
+body {
+  font-family: var(--font-sans, 'Inter'), sans-serif;
+  background-color: #f8f9fb;
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* -----------------------------------------
+   Container Utility (Optional)
+------------------------------------------ */
+.container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* -----------------------------------------
+   Hide Scrollbar (Global)
+------------------------------------------ */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d0d0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* -----------------------------------------
+   Animation Utilities
+------------------------------------------ */
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -----------------------------------------
+   Card Shadow Utility
+------------------------------------------ */
+.shadow-soft {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* -----------------------------------------
+   Smooth Transitions
+------------------------------------------ */
+* {
+  transition: all 0.15s ease-in-out;
+}
